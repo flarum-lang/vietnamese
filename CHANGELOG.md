@@ -1,6 +1,17 @@
 CHANGELOG
 =========
 
+2.0.16 (2026-12-12)
+-------------------
+
+**General changes**:
+
+* Updated validation translations (2 added).
+
+
+All changes: [2.0.15...2.0.16](https://github.com/flarum-lang/vietnamese/compare/2.0.15...2.0.16).
+
+
 2.0.15 (2026-11-25)
 -------------------
 
