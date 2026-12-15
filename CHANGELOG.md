@@ -1,6 +1,19 @@
 CHANGELOG
 =========
 
+2.0.17 (XXXX-XX-XX)
+-------------------
+
+**Added support for new extensions**:
+
+* [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (100% complete)
+* [`ianm/oauth-amazon`](https://github.com/imorland/flarum-ext-oauth-amazon) (100% complete)
+* [`ianm/oauth-twitch`](https://github.com/imorland/flarum-ext-oauth-twitch) (100% complete)
+
+
+All changes: [2.0.16...2.0.17](https://github.com/flarum-lang/vietnamese/compare/2.0.16...2.0.17).
+
+
 2.0.16 (2026-12-12)
 -------------------
 
