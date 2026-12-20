@@ -1,6 +1,35 @@
 CHANGELOG
 =========
 
+2.0.18 (2026-12-20)
+-------------------
+
+**Added support for new extensions**:
+
+* [`kbexit/auto-lock`](https://linkrobins.com/Karl/flarum-auto-lock.git) (100% complete)
+* [`kbexit/auto-verify`](https://linkrobins.com/Karl/flarum-auto-verify.git) (100% complete)
+* [`kbexit/badge-labels`](https://linkrobins.com/Karl/flarum-badge-labels.git) (100% complete)
+* [`kbexit/birdseye`](https://linkrobins.com/Karl/flarum-birdseye.git) (65% complete)
+* [`kbexit/clipboard`](https://linkrobins.com/Karl/flarum-clipboard.git) (100% complete)
+* [`kbexit/countdown-widget`](https://linkrobins.com/Karl/flarum-countdown-widget.git) (88% complete)
+* [`kbexit/discussion-banners`](https://linkrobins.com/Karl/flarum-discussion-banners.git) (83% complete)
+* [`kbexit/font-sizer`](https://linkrobins.com/Karl/flarum-font-sizer.git) (100% complete)
+* [`kbexit/html-widget`](https://linkrobins.com/Karl/flarum-html-widget.git) (64% complete)
+* [`kbexit/link-gate`](https://linkrobins.com/Karl/flarum-link-gate.git) (100% complete)
+* [`kbexit/markdown-widget`](https://linkrobins.com/Karl/flarum-markdown-widget.git) (75% complete)
+* [`kbexit/mobile-logo`](https://linkrobins.com/Karl/flarum-mobile-logo.git) (100% complete)
+* [`kbexit/op`](https://linkrobins.com/Karl/flarum-op.git) (100% complete)
+* [`kbexit/referral`](https://linkrobins.com/Karl/flarum-referral.git) (100% complete)
+* [`kbexit/shoutbox`](https://linkrobins.com/Karl/flarum-shoutbox.git) (100% complete)
+* [`kbexit/support`](https://linkrobins.com/Karl/flarum-support.git) (45% complete)
+* [`kbexit/toc`](https://linkrobins.com/Karl/flarum-toc.git) (100% complete)
+* [`kbexit/warble`](https://linkrobins.com/Karl/flarum-warble.git) (0% complete)
+* [`kbexit/wiki`](https://linkrobins.com/Karl/flarum-wiki.git) (89% complete)
+
+
+All changes: [2.0.17...2.0.18](https://github.com/flarum-lang/vietnamese/compare/2.0.17...2.0.18).
+
+
 2.0.17 (2026-12-16)
 -------------------
 
