@@ -1,6 +1,19 @@
 CHANGELOG
 =========
 
+2.0.19 (XXXX-XX-XX)
+-------------------
+
+**Added support for new extensions**:
+
+* [`datlechin/flarum-oauth-envato`](https://github.com/datlechin/flarum-oauth-envato) (50% complete)
+* [`datlechin/flarum-oauth-spotify`](https://github.com/datlechin/flarum-oauth-spotify) (50% complete)
+* [`datlechin/flarum-pronouns`](https://github.com/datlechin/flarum-pronouns) (33% complete)
+
+
+All changes: [2.0.18...2.0.19](https://github.com/flarum-lang/vietnamese/compare/2.0.18...2.0.19).
+
+
 2.0.18 (2026-12-20)
 -------------------
 
