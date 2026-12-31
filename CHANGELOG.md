@@ -1,6 +1,18 @@
 CHANGELOG
 =========
 
+2.0.20 (XXXX-XX-XX)
+-------------------
+
+**Added support for new extensions**:
+
+* [`huseyinfiliz/guest`](https://github.com/huseyinfiliz/guest) (4% complete)
+* [`huseyinfiliz/sort-changer`](https://github.com/huseyinfiliz/sort-changer) (6% complete)
+
+
+All changes: [2.0.19...2.0.20](https://github.com/flarum-lang/vietnamese/compare/2.0.19...2.0.20).
+
+
 2.0.19 (2026-12-30)
 -------------------
 
