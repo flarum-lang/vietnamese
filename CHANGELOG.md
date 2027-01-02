@@ -1,7 +1,7 @@
 CHANGELOG
 =========
 
-2.0.20 (XXXX-XX-XX)
+2.0.20 (2027-01-02)
 -------------------
 
 **Added support for new extensions**:
